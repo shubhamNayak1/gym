@@ -1,0 +1,7 @@
+{
+  "name": "IronFlow Gym Management",
+  "description": "A comprehensive gym management system with role-based access for Admin, Staff, and Customers, featuring subscription tracking, salary management, and real-time analytics.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
